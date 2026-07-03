@@ -1,0 +1,9 @@
+ftp.luckyinstitute.org
+www.luckyinstitute.org
+cms.luckyinstitute.org
+autodiscover.luckyinstitute.org
+erp.luckyinstitute.org
+mail.luckyinstitute.org
+autoconfig.luckyinstitute.org
+pma.luckyinstitute.org
+student.luckyinstitute.org
